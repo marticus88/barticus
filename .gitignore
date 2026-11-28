@@ -1,0 +1,19 @@
+# Xcode user settings
+xcuserdata/
+
+# xcodegen-generated project + build output
+# (project.yml is the source of truth; run `xcodegen generate` after cloning)
+*.xcodeproj/
+build/
+dist/
+.build/
+DerivedData/
+
+# Editors and macOS
+.idea/
+.DS_Store
+
+# Packaging
+*.ipa
+*.dSYM
+*.dSYM.zip

@@ -1,0 +1,32 @@
+name: Barticus
+options:
+  bundleIdPrefix: com.marticus
+  deploymentTarget:
+    macOS: "26.0"
+settings:
+  MACOSX_DEPLOYMENT_TARGET: "26.0"
+  SWIFT_VERSION: "5.0"
+  CODE_SIGN_STYLE: Automatic
+  ENABLE_HARDENED_RUNTIME: false
+
+targets:
+  Barticus:
+    type: application
+    platform: macOS
+    sources:
+      - path: Barticus
+    info:
+      path: Barticus/Resources/Info.plist
+      properties:
+        LSUIElement: true
+        CFBundleShortVersionString: "0.1.0"
+        CFBundleVersion: "1"
+    entitlements:
+      path: Barticus/Resources/Barticus.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.marticus.Barticus
+        PRODUCT_NAME: Barticus
+        INFOPLIST_KEY_NSHumanReadableCopyright: ""
